@@ -1,14 +1,20 @@
 # KitchenGame
 
-**小厨房，第一次开张。**  选一位厨师，翻开菜单，在角落的小钟归零前，端出第一笼热馒头。
+**小厨房，今天也开张。**  选一位厨师，翻开菜单，在角落的小钟归零前，端出第一笼热馒头。
 
-[下载 Windows 64 位试玩版 · V1.0.0](https://github.com/sprumn/KitchenGame/releases/download/V1.0.0/KitchenGame-V1.0.0-Windows-x64.zip)　·　[发行说明和校验文件](https://github.com/sprumn/KitchenGame/releases/tag/V1.0.0)　·　[告诉我们你的体验](https://github.com/sprumn/KitchenGame/issues/new/choose)
+[下载 Windows 64 位试玩版 · V1.0.1](https://github.com/sprumn/KitchenGame/releases/download/V1.0.1/KitchenGame-V1.0.1-Windows-x64.zip)　·　[发行说明和校验文件](https://github.com/sprumn/KitchenGame/releases/tag/V1.0.1)　·　[告诉我们你的体验](https://github.com/sprumn/KitchenGame/issues/new/choose)
 
 ![刺绣菜单前的小黑猫厨师](screenshots/kitchen.png)
 
+## V1.0.1 更新
+
+菜单和选关书会跟随当前设备切换按键图例。设置里可以预览画面、分开调整四路音量、切换按键方案。退出前会弹出确认。MOD 和关于页暂为占位。
+
+从 V1.0.0 升级时，建议先备份存档并解压到新文件夹。新版会沿用原音乐音量，把原音效值分别用于角色和界面。
+
 ## 第一局怎么玩
 
-完整解压 ZIP，打开 `KitchenGame` 文件夹，双击 `KitchenGame.exe`。保留旁边的文件和目录。启动鸣谢结束后，选择「开始游戏」，再从左页选一张地图，按右页的「开始！」。无需安装 Unity 或 Git。
+完整解压 ZIP，打开 `KitchenGame` 文件夹，双击 `KitchenGame.exe`。保留旁边的文件和目录。启动鸣谢结束后，选择「开始游戏」，用方向键或 WASD 选中地图后按空格或 Enter 进入。用鼠标时单击查看详情，双击同一张卡进入。无需安装 Unity 或 Git。
 
 | 关卡 | 这一局做什么 |
 | --- | --- |
@@ -22,17 +28,17 @@
 | 操作 | 按键 |
 | --- | --- |
 | 移动 | W A S D |
-| 取放、交互 | 空格 |
-| 切菜 | 左 Ctrl |
+| 拾取、放下 | 空格 |
+| 交互、切菜 | 左 Ctrl |
 | 竹溪食谱 | H 或 F1 |
 | 暂停、返回 | Esc |
 | 菜单选择和确认 | 方向键，Enter 或空格 |
 
-![双页选关书与竹溪蒸米铺](screenshots/book.png)
+![双页选关书和按键提示](screenshots/book.png)
 
-## 写给第一批玩家
+## 来说说这次的体验
 
-这是 KitchenGame 第一次和大家见面。我们想知道，哪一步让你停下来猜了半天？有没有哪个瞬间，你想马上再开一局？哪怕只说一句，也能帮我们决定下一步先改什么。
+我们想知道，哪一步让你停下来猜了半天？有没有哪个瞬间，你想马上再开一局？哪怕只说一句，也能帮我们决定下一步先改什么。
 
 [反馈问题或建议](https://github.com/sprumn/KitchenGame/issues/new/choose) · [查看已有反馈](https://github.com/sprumn/KitchenGame/issues) · [制作名单与素材鸣谢](CREDITS.md)
 
